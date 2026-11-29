@@ -155,7 +155,8 @@ class OverlaySubtitleService :
             setContent {
                 FloatingSubtitleOverlayContent(
                     onDragDelta = { dx, dy ->
-                        val currentParams = layoutParams ?: return@FloatingSubtitleOverlayContent
+                        val currentParams =
+                            this@OverlaySubtitleService.layoutParams ?: return@FloatingSubtitleOverlayContent
                         currentParams.x += dx.roundToInt()
                         // Gravity is BOTTOM, so dragging down decreases Y offset from bottom
                         currentParams.y = (currentParams.y - dy.roundToInt()).coerceAtLeast(24)
