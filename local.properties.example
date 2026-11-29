@@ -1,0 +1,4 @@
+# Copy this file to local.properties (Android Studio creates sdk.dir automatically).
+# Optionally point the Android app to your own deployed LiveTranslator backend server.
+# NEVER put your GEMINI_API_KEY inside local.properties or the Android APK.
+TRANSLATION_API_BASE_URL=https://ais-pre-uc72cnzi5m24jel5fqpewt-113554103626.asia-northeast1.run.app

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LiveTranslator</string>
+    <string name="notification_channel_name">Live Audio Translation</string>
+    <string name="notification_channel_desc">Active while LiveTranslator captures playback audio to show live subtitles.</string>
+    <string name="notification_title">LiveTranslator is active</string>
+    <string name="notification_text">Capturing media playback audio for live subtitles.</string>
+    <string name="notification_action_stop">Stop Translation</string>
+</resources>
